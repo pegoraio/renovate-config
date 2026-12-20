@@ -10,6 +10,7 @@
 
   "extends": [
     "config:recommended",
+    ":enablePreCommit",
     ":semanticCommits",
     ":semanticCommitTypeAll(chore)",
     ":dependencyDashboard",
